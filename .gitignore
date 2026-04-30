@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+kk# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -52,7 +52,7 @@ coverage.xml
 .hypothesis/
 
 # Jupyter Notebook checkpoints
-.ipynb_checkpoints
+.ipynb_checkpoints/
 
 # pyenv
 .python-version
@@ -79,4 +79,9 @@ coverage.xml
 *~
 
 # Project-specific
-publications_backup.json
+# (ANTES ignorabas publications_backup.json, si ya no lo usas puedes eliminarlo)
+# publications_backup.json
+
+# NO ignoramos publications.json ni papers.bib
+# porque forman parte del resultado del proyecto
+

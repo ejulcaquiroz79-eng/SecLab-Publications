@@ -115,6 +115,11 @@ def main():
                 print(f"  ✗ No se pudo obtener BibTeX para DOI: {doi}")
                 continue
 
+            # add_entry ahora:
+            # - evita duplicados globales
+            # - formatea BibTeX
+            # - corrige nombres
+            # - actualiza papers.bib automáticamente
             data, added = add_entry(
                 data,
                 doi=doi,
