@@ -155,7 +155,7 @@ Es el archivo final que se puede usar directamente en LaTeX.
 
 ## 👤 Autor
 
-Proyecto desarrollado por **Jair Julca Quiroz**  
+Proyecto desarrollado por **Edinson Jair Julca Quiroz**  
 Universidad Politécnica de Madrid  
 
 ---
