@@ -2,221 +2,6 @@
     "total": 169,
     "publications": [
         {
-            "doi": "10.1145/3592533.3592811",
-            "bibtex": "@inproceedings{Raffa_2023,\n    series={SESAME ’23},\n    title={AWSomePy: A Dataset and Characterization of Serverless Applications},\n    url={http://dx.doi.org/10.1145/3592533.3592811},\n    DOI={10.1145/3592533.3592811},\n    booktitle={Proceedings of the 1st Workshop on SErverless Systems, Applications and MEthodologies},\n    publisher={ACM},\n    author={Raffa, Giuseppe and Alís, Jorge Blasco and O’Keeffe, Dan and Dash, Santanu Kumar},\n    year={2023},\n    month=May,\n    pages={50–56},\n    collection={SESAME ’23} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3176258.3176945",
-            "bibtex": "@inproceedings{Sivakumaran_2018,\n    series={CODASPY ’18},\n    title={A Low Energy Profile: Analysing Characteristic Security on BLE Peripherals},\n    url={http://dx.doi.org/10.1145/3176258.3176945},\n    DOI={10.1145/3176258.3176945},\n    booktitle={Proceedings of the Eighth ACM Conference on Data and Application Security and Privacy},\n    publisher={ACM},\n    author={Sivakumaran, Pallavi and Blasco Alis, Jorge},\n    year={2018},\n    month=Mar,\n    pages={152–154},\n    collection={CODASPY ’18} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.jss.2014.11.050",
-            "bibtex": "@article{Blasco_2015,\n    title={Hindering data theft with encrypted data trees},\n    volume={101},\n    ISSN={0164-1212},\n    url={http://dx.doi.org/10.1016/J.JSS.2014.11.050},\n    DOI={10.1016/j.jss.2014.11.050},\n    journal={Journal of Systems and Software},\n    publisher={Elsevier BV},\n    author={Blasco, Jorge and Tapiador, Juan E. and Peris-López, Pedro and Suarez-Tangil, Guillermo},\n    year={2015},\n    month=Mar,\n    pages={147â€“158} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.eswa.2013.07.106",
-            "bibtex": "@article{Suarez_Tangil_2014,\n    title={Dendroid: A text mining approach to analyzing and classifying code structures in Android malware families},\n    volume={41},\n    ISSN={0957-4174},\n    url={http://dx.doi.org/10.1016/j.eswa.2013.07.106},\n    DOI={10.1016/j.eswa.2013.07.106},\n    number={4},\n    journal={Expert Systems with Applications},\n    publisher={Elsevier BV},\n    author={Suarez-Tangil, Guillermo and Tapiador, Juan E. and Peris-López, Pedro and Blasco, Jorge},\n    year={2014},\n    month=Mar,\n    pages={1104â€“1117} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1155/2014/120626",
-            "bibtex": "@article{de_Fuentes_2014,\n    title={Applying Information Hiding in VANETs to Covertly Report Misbehaving Vehicles},\n    volume={10},\n    ISSN={1550-1477},\n    url={http://dx.doi.org/10.1155/2014/120626},\n    DOI={10.1155/2014/120626},\n    number={2},\n    journal={International Journal of Distributed Sensor Networks},\n    publisher={SAGE Publications},\n    author={de Fuentes, Jose Maria and Blasco, Jorge and González-Tablas, Ana Isabel and González-Manzano, Lorena},\n    year={2014},\n    month=Feb,\n    pages={120626} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1109/cns.2014.6997518",
-            "bibtex": "@inproceedings{Blasco_2014,\n    title={A tunable proof of ownership scheme for deduplication using Bloom filters},\n    url={http://dx.doi.org/10.1109/CNS.2014.6997518},\n    DOI={10.1109/cns.2014.6997518},\n    booktitle={2014 IEEE Conference on Communications and Network Security},\n    publisher={IEEE},\n    author={Blasco, Jorge and Di Pietro, Roberto and Orfila, Agustin and Sorniotti, Alessandro},\n    year={2014},\n    month=Oct,\n    pages={481â€“489} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.sysarc.2013.07.009",
-            "bibtex": "@article{de_Fuentes_2013,\n    title={WEVAN – A mechanism for evidence creation and verification in VANETs},\n    volume={59},\n    ISSN={1383-7621},\n    url={http://dx.doi.org/10.1016/j.sysarc.2013.07.009},\n    DOI={10.1016/j.sysarc.2013.07.009},\n    number={10},\n    journal={Journal of Systems Architecture},\n    publisher={Elsevier BV},\n    author={de Fuentes, J.M. and González-Manzano, L. and González-Tablas, A.I. and Blasco, J.},\n    year={2013},\n    month=Nov,\n    pages={985–995} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.cose.2012.01.008",
-            "bibtex": "@article{Blasco_2012,\n    title={Bypassing information leakage protection with trusted applications},\n    volume={31},\n    ISSN={0167-4048},\n    url={http://dx.doi.org/10.1016/J.COSE.2012.01.008},\n    DOI={10.1016/j.cose.2012.01.008},\n    number={4},\n    journal={Computers &amp; Security},\n    publisher={Elsevier BV},\n    author={Blasco, Jorge and Hernández-Castro, Julio Cesar and Tapiador, Juan E. and Ribagorda, Arturo},\n    year={2012},\n    month=June,\n    pages={557â€“568} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.jnca.2011.10.003",
-            "bibtex": "@article{Blasco_2012,\n    title={A framework for avoiding steganography usage over HTTP},\n    volume={35},\n    ISSN={1084-8045},\n    url={http://dx.doi.org/10.1016/j.jnca.2011.10.003},\n    DOI={10.1016/j.jnca.2011.10.003},\n    number={1},\n    journal={Journal of Network and Computer Applications},\n    publisher={Elsevier BV},\n    author={Blasco, Jorge and Hernández-Castro, Julio Cesar and de Fuentes, José María and Ramos, Benjamín},\n    year={2012},\n    month=Jan,\n    pages={491–501} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.4018/978-1-60960-765-4.ch004",
-            "bibtex": "@inbook{Raya_2011,\n    title={Cross-Site Scripting: An overview},\n    url={http://dx.doi.org/10.4018/978-1-60960-765-4.CH004},\n    DOI={10.4018/978-1-60960-765-4.ch004},\n    booktitle={Innovations in SMEs and Conducting E-Business},\n    publisher={IGI Global},\n    author={Raya, Almudena Alcaide and Alís, Jorge Blasco and Herrero, Eduardo Galán and Diaz-Pabón, Agustín Orfila},\n    year={2011},\n    pages={61–75} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.cose.2011.08.010",
-            "bibtex": "@article{Gascon_2011,\n    title={Analysis of update delays in signature-based network intrusion detection systems},\n    volume={30},\n    ISSN={0167-4048},\n    url={http://dx.doi.org/10.1016/J.COSE.2011.08.010},\n    DOI={10.1016/j.cose.2011.08.010},\n    number={8},\n    journal={Computers &amp; Security},\n    publisher={Elsevier BV},\n    author={Gascon, Hugo and Orfila, Agustin and Blasco, Jorge},\n    year={2011},\n    month=Nov,\n    pages={613â€“624} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1109/ares.2010.53",
-            "bibtex": "@inproceedings{Blasco_2010,\n    title={Improving Network Intrusion Detection by Means of Domain-Aware Genetic Programming},\n    url={http://dx.doi.org/10.1109/ARES.2010.53},\n    DOI={10.1109/ares.2010.53},\n    booktitle={2010 International Conference on Availability, Reliability and Security},\n    publisher={IEEE},\n    author={Blasco, Jorge and Orfila, Agustín and Ribagorda, Arturo},\n    year={2010},\n    month=Feb,\n    pages={327–332} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/978-3-642-04091-7_16",
-            "bibtex": "@inbook{Suarez_Tangil_2009,\n    title={Automatic Rule Generation Based on Genetic Programming for Event Correlation},\n    ISBN={9783642040917},\n    ISSN={1867-5670},\n    url={http://dx.doi.org/10.1007/978-3-642-04091-7_16},\n    DOI={10.1007/978-3-642-04091-7_16},\n    booktitle={Computational Intelligence in Security for Information Systems},\n    publisher={Springer Berlin Heidelberg},\n    author={Suarez-Tangil, G. and Palomar, E. and de Fuentes, J. M. and Blasco, J. and Ribagorda, A.},\n    year={2009},\n    pages={127â€“134} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/978-3-642-01244-0_12",
-            "bibtex": "@inbook{Blasco_2009,\n    title={Steganalysis of Hydan},\n    ISBN={9783642012440},\n    ISSN={1868-422X},\n    url={http://dx.doi.org/10.1007/978-3-642-01244-0_12},\n    DOI={10.1007/978-3-642-01244-0_12},\n    booktitle={Emerging Challenges for Security, Privacy and Trust},\n    publisher={Springer Berlin Heidelberg},\n    author={Blasco, Jorge and Hernández-Castro, Julio C. and Tapiador, Juan M. E. and Ribagorda, Arturo and Orellana-Quiros, Miguel A.},\n    year={2009},\n    pages={132â€“142} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.5220/0001925403990406",
-            "bibtex": "@inproceedings{2008,\n    url={http://dx.doi.org/10.5220/0001925403990406},\n    DOI={10.5220/0001925403990406},\n    booktitle={Proceedings of the International Conference on Security and Cryptography},\n    publisher={SciTePress - Science and and Technology Publications},\n    year={2008},\n    pages={399â€“406} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/s10207-025-01015-1",
-            "bibtex": "@article{Wang_2025,\n    title={Secure in the dark? An in-depth analysis of dark web markets security},\n    volume={24},\n    ISSN={1615-5270},\n    url={http://dx.doi.org/10.1007/s10207-025-01015-1},\n    DOI={10.1007/s10207-025-01015-1},\n    number={3},\n    journal={International Journal of Information Security},\n    publisher={Springer Science and Business Media LLC},\n    author={Wang, Yichao and Arief, Budi and Hernández-Castro, Julio},\n    year={2025}, month=Apr }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3688459.3688470",
-            "bibtex": "@inproceedings{Leguesse_2024,\n    series={EuroUSEC 2024},\n    title={A Metric to Assess the Reliability of Crowd-sourced SUS Scores: A Case Study on the PoPLar Authentication Tool},\n    url={http://dx.doi.org/10.1145/3688459.3688470},\n    DOI={10.1145/3688459.3688470},\n    booktitle={Proceedings of the 2024 European Symposium on Usable Security},\n    publisher={ACM},\n    author={Leguesse, Yonas and Vella, Mark and Colombo, Christian and Hernández-Castro, Julio},\n    year={2024},\n    month=Sept,\n    pages={309â€“321},\n    collection={EuroUSEC 2024} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3655693.3655716",
-            "bibtex": "@inproceedings{Ozkok_2024,\n    series={EICC 2024},\n    title={Honeypot’s Best Friend? Investigating ChatGPT’s Ability to Evaluate Honeypot Logs},\n    url={http://dx.doi.org/10.1145/3655693.3655716},\n    DOI={10.1145/3655693.3655716},\n    booktitle={European Interdisciplinary Cybersecurity Conference},\n    publisher={ACM},\n    author={Ozkok, Meryem Berfin and Birinci, Baturay and Cetin, Orcun and Arief, Budi and Hernández-Castro, Julio},\n    year={2024},\n    month=June,\n    pages={128–135},\n    collection={EICC 2024} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3655693.3655700",
-            "bibtex": "@inproceedings{Wang_2024,\n    series={EICC 2024},\n    title={Analysis of Security Mechanisms of Dark Web Markets},\n    url={http://dx.doi.org/10.1145/3655693.3655700},\n    DOI={10.1145/3655693.3655700},\n    booktitle={European Interdisciplinary Cybersecurity Conference},\n    publisher={ACM},\n    author={Wang, Yichao and Arief, Budi and Hernández-Castro, Julio},\n    year={2024},\n    month=June,\n    pages={120â€“127},\n    collection={EICC 2024} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3629999",
-            "bibtex": "@article{Arief_2023,\n    title={Introduction to the Special Issue on Ransomware},\n    volume={4},\n    ISSN={2576-5337},\n    url={http://dx.doi.org/10.1145/3629999},\n    DOI={10.1145/3629999},\n    number={4},\n    journal={Digital Threats: Research and Practice},\n    publisher={Association for Computing Machinery (ACM)},\n    author={Arief, Budi and Connolly, Lena and Hernández-Castro, Julio and Liska, Allan and Ryan, Peter Y A.},\n    year={2023},\n    month=Nov,\n    pages={1â€“3} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.3390/e24050613",
-            "bibtex": "@article{Almaraz_Luengo_2022,\n    title={Critical Analysis of Hypothesis Tests in Federal Information Processing Standard (140-2)},\n    volume={24},\n    ISSN={1099-4300},\n    url={http://dx.doi.org/10.3390/e24050613},\n    DOI={10.3390/e24050613},\n    number={5},\n    journal={Entropy},\n    publisher={MDPI AG},\n    author={Almaraz Luengo, Elena and Cerna, Marcos Brian Leiva and Villalba, Luis Javier GarcÃ­a and Hernández-Castro, Julio and Hurley-Smith, Darren},\n    year={2022},\n    month=Apr,\n    pages={613} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.3390/s18103372",
-            "bibtex": "@article{Armas_Vega_2018,\n    title={Digital Images Authentication Technique Based on DWT, DCT and Local Binary Patterns},\n    volume={18},\n    ISSN={1424-8220},\n    url={http://dx.doi.org/10.3390/s18103372},\n    DOI={10.3390/s18103372},\n    number={10},\n    journal={Sensors},\n    publisher={MDPI AG},\n    author={Armas Vega, Esteban Alejandro and Sandoval Orozco, Ana Lucila and GarcÃ­a Villalba, Luis Javier and Hernández-Castro, Julio},\n    year={2018},\n    month=Oct,\n    pages={3372} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/s11042-013-1837-6",
-            "bibtex": "@article{Sandoval_Orozco_2014,\n    title={Analysis of errors in exif metadata on mobile devices},\n    volume={74},\n    ISSN={1573-7721},\n    url={http://dx.doi.org/10.1007/s11042-013-1837-6},\n    DOI={10.1007/s11042-013-1837-6},\n    number={13},\n    journal={Multimedia Tools and Applications},\n    publisher={Springer Science and Business Media LLC},\n    author={Sandoval Orozco, Ana Lucila and Arenas González, David Manuel and García Villalba, Luis Javier and Hernández-Castro, Julio},\n    year={2014},\n    month=Jan,\n    pages={4735–4763} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1109/csr64739.2025.11130034",
-            "bibtex": "@inproceedings{Ruiz_Villafranca_2025,\n    title={Adaptive Weighted Ensemble Learning for Intrusion Detection in Industrial IoT and Edge Computing},\n    url={http://dx.doi.org/10.1109/CSR64739.2025.11130034},\n    DOI={10.1109/csr64739.2025.11130034},\n    booktitle={2025 IEEE International Conference on Cyber Security and Resilience (CSR)},\n    publisher={IEEE},\n    author={Ruiz-Villafranca, Sergio and García-Sáez, Luis Miguel and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Gómez, Juan Manuel Castelo and Martínez, Jose Luis},\n    year={2025},\n    month=Aug,\n    pages={248–253} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.iot.2024.101308",
-            "bibtex": "@article{Ruiz_Villafranca_2024,\n    title={A forensic tool for the identification, acquisition and analysis of sources of evidence in IoT investigations},\n    volume={27},\n    ISSN={2542-6605},\n    url={http://dx.doi.org/10.1016/j.iot.2024.101308},\n    DOI={10.1016/j.iot.2024.101308},\n    journal={Internet of Things},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Gómez, Juan Manuel Castelo and Roldán-Gómez, José},\n    year={2024},\n    month=Oct,\n    pages={101308} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/s11227-024-06166-x",
-            "bibtex": "@article{Ruiz_Villafranca_2024,\n    title={A TabPFN-based intrusion detection system for the industrial internet of things},\n    volume={80},\n    ISSN={1573-0484},\n    url={http://dx.doi.org/10.1007/s11227-024-06166-x},\n    DOI={10.1007/s11227-024-06166-x},\n    number={14},\n    journal={The Journal of Supercomputing},\n    publisher={Springer Science and Business Media LLC},\n    author={Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Gómez, Juan Manuel Castelo and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2024},\n    month=May,\n    pages={20080–20117} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.adhoc.2024.103718",
-            "bibtex": "@article{Ruiz_Villafranca_2025,\n    title={A self-contained emulator for the forensic examination of IoE scenarios},\n    volume={168},\n    ISSN={1570-8705},\n    url={http://dx.doi.org/10.1016/j.adhoc.2024.103718},\n    DOI={10.1016/j.adhoc.2024.103718},\n    journal={Ad Hoc Networks},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Castelo Gómez, Juan Manuel and Carrillo-Mondéjar, Javier and Roldán-Gómez, José and Martínez, José Luis Martínez},\n    year={2025},\n    month=Mar,\n    pages={103718} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1093/comjnl/bxad062",
-            "bibtex": "@article{Castelo_G_mez_2023,\n    title={A Concept Forensic Methodology For The Investigation Of IoT Cyberincidents},\n    volume={67},\n    ISSN={1460-2067},\n    url={http://dx.doi.org/10.1093/comjnl/bxad062},\n    DOI={10.1093/comjnl/bxad062},\n    number={4},\n    journal={The Computer Journal},\n    publisher={Oxford University Press (OUP)},\n    author={Castelo Gómez, Juan Manuel and Carrillo-Mondéjar, Javier and Roldán-Gómez, José and Martínez Martínez, José Luis},\n    year={2023},\n    month=June,\n    pages={1324–1345} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/s11227-023-05098-2",
-            "bibtex": "@article{Ruiz_Villafranca_2023,\n    title={MECInOT: a multi-access edge computing and industrial internet of things emulator for the modelling and study of cybersecurity threats},\n    volume={79},\n    ISSN={1573-0484},\n    url={http://dx.doi.org/10.1007/s11227-023-05098-2},\n    DOI={10.1007/s11227-023-05098-2},\n    number={11},\n    journal={The Journal of Supercomputing},\n    publisher={Springer Science and Business Media LLC},\n    author={Ruiz-Villafranca, Sergio and Carrillo-Mondéjar, Javier and Castelo Gómez, Juan Manuel and Roldán-Gómez, José},\n    year={2023},\n    month=Mar,\n    pages={11895–11933} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/s10207-023-00776-x",
-            "bibtex": "@article{Castelo_G_mez_2023,\n    title={Integrating the edge computing paradigm into the development of IoT forensic methodologies},\n    volume={23},\n    ISSN={1615-5270},\n    url={http://dx.doi.org/10.1007/s10207-023-00776-x},\n    DOI={10.1007/s10207-023-00776-x},\n    number={2},\n    journal={International Journal of Information Security},\n    publisher={Springer Science and Business Media LLC},\n    author={Castelo Gómez, Juan Manuel and Ruiz-Villafranca, Sergio},\n    year={2023},\n    month=Nov,\n    pages={1093–1116} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.engappai.2023.106344",
-            "bibtex": "@article{Rold_n_G_mez_2023,\n    title={An automatic complex event processing rules generation system for the recognition of real-time IoT attack patterns},\n    volume={123},\n    ISSN={0952-1976},\n    url={http://dx.doi.org/10.1016/j.engappai.2023.106344},\n    DOI={10.1016/j.engappai.2023.106344},\n    journal={Engineering Applications of Artificial Intelligence},\n    publisher={Elsevier BV},\n    author={Roldán-Gómez, José and Boubeta-Puig, Juan and Carrillo-Mondéjar, Javier and Castelo Gómez, Juan Manuel and del Rincón, Jesús Martínez},\n    year={2023},\n    month=Aug,\n    pages={106344} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.comnet.2023.109868",
-            "bibtex": "@article{Ruiz_Villafranca_2023,\n    title={A MEC-IIoT intelligent threat detector based on machine learning boosted tree algorithms},\n    volume={233},\n    ISSN={1389-1286},\n    url={http://dx.doi.org/10.1016/j.comnet.2023.109868},\n    DOI={10.1016/j.comnet.2023.109868},\n    journal={Computer Networks},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Gómez, Juan Manuel Castelo and Villalón, José Miguel},\n    year={2023},\n    month=Sept,\n    pages={109868} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.fsidi.2022.301451",
-            "bibtex": "@article{Castelo_G_mez_2022,\n    title={Forensic analysis of the Xiaomi Mi Smart Sensor Set},\n    volume={42-43},\n    ISSN={2666-2817},\n    url={http://dx.doi.org/10.1016/j.fsidi.2022.301451},\n    DOI={10.1016/j.fsidi.2022.301451},\n    journal={Forensic Science International: Digital Investigation},\n    publisher={Elsevier BV},\n    author={Castelo Gómez, Juan Manuel and Carrillo-Mondéjar, Javier and Martínez Martínez, José Luis and Navarro García, Jorge},\n    year={2022},\n    month=Oct,\n    pages={301451} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1088/1742-6596/2224/1/012082",
-            "bibtex": "@article{Castelo_G_mez_2022,\n    title={Forensic Analysis of the IoT Operating System Ubuntu Core},\n    volume={2224},\n    ISSN={1742-6596},\n    url={http://dx.doi.org/10.1088/1742-6596/2224/1/012082},\n    DOI={10.1088/1742-6596/2224/1/012082},\n    number={1},\n    journal={Journal of Physics: Conference Series},\n    publisher={IOP Publishing},\n    author={Castelo Gómez, Juan Manuel and Roldán Gómez, José and Martínez, José Luis Martínez and Amo Mínguez, Álvaro del},\n    year={2022},\n    month=Apr,\n    pages={012082} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1109/smc52423.2021.9658711",
-            "bibtex": "@inproceedings{Roldan_Gomez_2021,\n    title={Attack Pattern Recognition in the Internet of Things using Complex Event Processing and Machine Learning},\n    url={http://dx.doi.org/10.1109/SMC52423.2021.9658711},\n    DOI={10.1109/smc52423.2021.9658711},\n    booktitle={2021 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},\n    publisher={IEEE},\n    author={Roldan-Gomez, Jose and Boubeta-Puig, Juan and Castelo Gomez, Juan Manuel and Carrillo-Mondejar, Javier and Martínez Martínez, Jose Luis},\n    year={2021},\n    month=Oct,\n    pages={1919â€“1926} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1155/2020/8810708",
-            "bibtex": "@article{Carrillo_Mondejar_2020,\n    title={Automatic Analysis Architecture of IoT Malware Samples},\n    volume={2020},\n    ISSN={1939-0114},\n    url={http://dx.doi.org/10.1155/2020/8810708},\n    DOI={10.1155/2020/8810708},\n    journal={Security and Communication Networks},\n    publisher={Wiley},\n    author={Carrillo-Mondejar, Javier and Castelo Gomez, Juan Manuel and Núñez-Gómez, Carlos and Roldán Gómez, Jose and Martínez, José Luis},\n    editor={Zhang, Yin},\n    year={2020},\n    month=Oct,\n    pages={1–12} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1007/s11416-020-00359-7",
-            "bibtex": "@article{Carrillo_Mond_jar_2020,\n    title={An instrumentation based algorithm for stack overflow detection},\n    volume={16},\n    ISSN={2263-8733},\n    url={http://dx.doi.org/10.1007/s11416-020-00359-7},\n    DOI={10.1007/s11416-020-00359-7},\n    number={3},\n    journal={Journal of Computer Virology and Hacking Techniques},\n    publisher={Springer Science and Business Media LLC},\n    author={Carrillo-Mondéjar, J. and Castelo-Gómez, J. M. and Roldán-Gómez, J. and Martínez, J. L.},\n    year={2020},\n    month=July,\n    pages={245–256} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.3390/e21121141",
-            "bibtex": "@article{Castelo_G_mez_2019,\n    title={Non-Volatile Memory Forensic Analysis in Windows 10 IoT Core},\n    volume={21},\n    ISSN={1099-4300},\n    url={http://dx.doi.org/10.3390/e21121141},\n    DOI={10.3390/e21121141},\n    number={12},\n    journal={Entropy},\n    publisher={MDPI AG},\n    author={Castelo Gómez, Juan Manuel and Roldán Gómez, José and Carrillo Mondéjar, Javier and Martínez Martínez, José Luis},\n    year={2019},\n    month=Nov,\n    pages={1141} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.comnet.2026.112205",
-            "bibtex": "@article{Garc_a_S_ez_2026,\n    title={Hybrid clustering-guided federated learning for robust intrusion detection in highly heterogeneous IoT environments},\n    volume={281},\n    ISSN={1389-1286},\n    url={http://dx.doi.org/10.1016/j.comnet.2026.112205},\n    DOI={10.1016/j.comnet.2026.112205},\n    journal={Computer Networks},\n    publisher={Elsevier BV},\n    author={García-Sáez, Luis Miguel and Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2026},\n    month=May,\n    pages={112205} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3767740",
-            "bibtex": "@article{Garc_a_S_ez_2026,\n    title={Poisoning-Resilient Federated Learning for MEC-IoT Environments Using Blockchain},\n    volume={26},\n    ISSN={1557-6051},\n    url={http://dx.doi.org/10.1145/3767740},\n    DOI={10.1145/3767740},\n    number={1},\n    journal={ACM Transactions on Internet Technology},\n    publisher={Association for Computing Machinery (ACM)},\n    author={García-Sáez, Luis Miguel and Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2026},\n    month=Jan,\n    pages={1–30} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1109/smc58881.2025.11342921",
-            "bibtex": "@inproceedings{Garc_a_S_ez_2025,\n    title={Adaptive Federated Learning-Based Architecture for Intrusion Detection in IoT/IIoT Environments},\n    url={http://dx.doi.org/10.1109/SMC58881.2025.11342921},\n    DOI={10.1109/smc58881.2025.11342921},\n    booktitle={2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},\n    publisher={IEEE},\n    author={García-Sáez, Luis Miguel and Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2025},\n    month=Oct,\n    pages={6810–6815} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.future.2025.107707",
-            "bibtex": "@article{Ruiz_Villafranca_2025,\n    title={WFE-Tab: Overcoming limitations of TabPFN in IIoT-MEC environments with a weighted fusion ensemble-TabPFN model for improved IDS performance},\n    volume={166},\n    ISSN={0167-739X},\n    url={http://dx.doi.org/10.1016/j.future.2025.107707},\n    DOI={10.1016/j.future.2025.107707},\n    journal={Future Generation Computer Systems},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis and Gañán, Carlos H.},\n    year={2025},\n    month=May,\n    pages={107707} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.3390/app122110991",
-            "bibtex": "@article{Rold_n_G_mez_2022,\n    title={Security Analysis of the MQTT-SN Protocol for the Internet of Things},\n    volume={12},\n    ISSN={2076-3417},\n    url={http://dx.doi.org/10.3390/app122110991},\n    DOI={10.3390/app122110991},\n    number={21},\n    journal={Applied Sciences},\n    publisher={MDPI AG},\n    author={Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Castelo Gómez, Juan Manuel and Ruiz-Villafranca, Sergio},\n    year={2022},\n    month=Oct,\n    pages={10991} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
             "doi": "10.56443/w9eva279",
             "bibtex": "@article{Vidal_Picazo_2024,\n    title={Importancia de la capacitación de la enfermera en las principales técnicas quirúrgicas ante la cirugía de columna cervical y lumbar en procesos degenerativos},\n    volume={52},\n    ISSN={0301-696X},\n    url={http://dx.doi.org/10.56443/w9eva279},\n    DOI={10.56443/w9eva279},\n    number={5},\n    journal={Revista de Sanidad Militar},\n    publisher={Direccion General de Sanidad Sedena Mexico},\n    author={Vidal Picazo, Verónica and García Álvarez, Alma Delia and Rodríguez Pérez, Lucía},\n    year={2024}, month=May }\n",
             "_source": "semantic_scholar"
@@ -234,6 +19,11 @@
         {
             "doi": "10.47993/gmb.v44i1.255",
             "bibtex": "@article{Pablo_Jaldin_2021,\n    title={Manejo farmacológico domiciliario de emergencia para pacientes COVID-19 positivos},\n    volume={44},\n    ISSN={1012-2966},\n    url={http://dx.doi.org/10.47993/GMB.V44I1.255},\n    DOI={10.47993/gmb.v44i1.255},\n    number={1},\n    journal={Gaceta Médica Boliviana},\n    publisher={Universidad Mayor de San Simon},\n    author={Pablo Jaldin, Juan and Treviño, Alexia and Alvarez, Arturo and Sadud, Sharel and Peña, Mauricio},\n    year={2021},\n    month=June,\n    pages={121–122} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.33000/mlspr.v2i2.364",
+            "bibtex": "@article{Acosta_Zuluaga_2019,\n    title={Imagen inconsciente del cuerpo y consumo de tratamientos estéticos quirúrgicos en tres mujeres de la ciudad de Cali.},\n    volume={2},\n    ISSN={2605-5295},\n    url={http://dx.doi.org/10.33000/MLSPR.V2I2.364},\n    DOI={10.33000/mlspr.v2i2.364},\n    number={2},\n    journal={MLS Psychology Research},\n    publisher={MLS Journals S.L},\n    author={Acosta Zuluaga, Angelica and Rondon Alvarez, Angie Carolina and Arango Duran, Lina Maria},\n    year={2019}, month=Dec }\n",
             "_source": "semantic_scholar"
         },
         {
@@ -312,11 +102,6 @@
             "_source": "semantic_scholar"
         },
         {
-            "doi": "10.4067/s0718-34292011000300013",
-            "bibtex": "@article{Fierro_Tapia_2011,\n    title={Carábidos (Coleóptera: Carabidae) presentes en un relicto vegetacional del llano central de La Araucanía},\n    volume={29},\n    ISSN={0718-3429},\n    url={http://dx.doi.org/10.4067/S0718-34292011000300013},\n    DOI={10.4067/s0718-34292011000300013},\n    number={3},\n    journal={Idesia (Arica)},\n    publisher={SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)},\n    author={Fierro Tapia, Andrés and Zúñiga Alvarez, Alfredo and Aguilera Puente, Alfonso and Rebolledo Ranz, Ramón},\n    year={2011},\n    month=Dec,\n    pages={87–94} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
             "doi": "10.11144/javeriana.10554.819",
             "bibtex": "@phdthesis{1,\n    title={Caracterización de patrones mentales en el uso de parábolas literarias en estudiantes de grado noveno de educación básica secundaria},\n    url={http://dx.doi.org/10.11144/javeriana.10554.819},\n    DOI={10.11144/javeriana.10554.819},\n    school={Editorial Pontificia Universidad Javeriana},\n    author={ and Cortés, Andrea and Rodríguez Bogotá, Melba and Torres Álvarez, Alcira Janneth},\n    editor={Gómez Hernández, Félix Antonio and Lora Aguirre, Mauricio} }\n",
             "_source": "semantic_scholar"
@@ -339,6 +124,21 @@
         {
             "doi": "10.54495/rev.cientifica.v6i1.446",
             "bibtex": "@article{Ver_nica_lvarez_1988,\n    title={Inhibición de streptococcus pyogenes y staphylococcus aureus por extractos vegetales usados en el tratamiento de afecciones respiratorias},\n    volume={6},\n    ISSN={2070-8246},\n    url={http://dx.doi.org/10.54495/rev.cientifica.v6i1.446},\n    DOI={10.54495/rev.cientifica.v6i1.446},\n    number={1},\n    journal={Revista Científica},\n    publisher={Universidad de San Carlos de Guatemala - OpenCiencia},\n    author={Verónica Álvarez, Alma and Cáceres, Armando},\n    year={1988},\n    month=Dec,\n    pages={14–21} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1109/acsac63791.2024.00093",
+            "bibtex": "@inproceedings{Yilmaz_2024,\n    title={Assessing the Silent Frontlines: Exploring the Impact of DDoS Hacktivism in the Russo-Ukrainian War},\n    url={http://dx.doi.org/10.1109/ACSAC63791.2024.00093},\n    DOI={10.1109/acsac63791.2024.00093},\n    booktitle={2024 Annual Computer Security Applications Conference (ACSAC)},\n    publisher={IEEE},\n    author={Yilmaz, Yagiz and Cetin, Orcun and Ozturk, Omer Said and Ekmekcioglu, Emre and Arief, Budi and Hernández-Castro, Julio},\n    year={2024},\n    month=Dec,\n    pages={1156â€“1171} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3568994",
+            "bibtex": "@article{Yilmaz_2023,\n    title={Personality Types and Ransomware Victimisation},\n    volume={4},\n    ISSN={2576-5337},\n    url={http://dx.doi.org/10.1145/3568994},\n    DOI={10.1145/3568994},\n    number={4},\n    journal={Digital Threats: Research and Practice},\n    publisher={Association for Computing Machinery (ACM)},\n    author={Yilmaz, Yagiz and Cetin, Orcun and Grigore, Claudia and Arief, Budi and Hernández-Castro, Julio},\n    year={2023},\n    month=Oct,\n    pages={1â€“25} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.jisa.2021.102934",
+            "bibtex": "@article{Yilmaz_2021,\n    title={Investigating the impact of ransomware splash screens},\n    volume={61},\n    ISSN={2214-2126},\n    url={http://dx.doi.org/10.1016/j.jisa.2021.102934},\n    DOI={10.1016/j.jisa.2021.102934},\n    journal={Journal of Information Security and Applications},\n    publisher={Elsevier BV},\n    author={Yilmaz, Yagiz and Cetin, Orcun and Arief, Budi and Hernández-Castro, Julio},\n    year={2021},\n    month=Sept,\n    pages={102934} }\n",
             "_source": "semantic_scholar"
         },
         {
@@ -637,26 +437,6 @@
             "_source": "semantic_scholar"
         },
         {
-            "doi": "10.33000/mlspr.v2i2.364",
-            "bibtex": "@article{Acosta_Zuluaga_2019,\n    title={Imagen inconsciente del cuerpo y consumo de tratamientos estéticos quirúrgicos en tres mujeres de la ciudad de Cali.},\n    volume={2},\n    ISSN={2605-5295},\n    url={http://dx.doi.org/10.33000/MLSPR.V2I2.364},\n    DOI={10.33000/mlspr.v2i2.364},\n    number={2},\n    journal={MLS Psychology Research},\n    publisher={MLS Journals S.L},\n    author={Acosta Zuluaga, Angelica and Rondon Alvarez, Angie Carolina and Arango Duran, Lina Maria},\n    year={2019}, month=Dec }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1109/acsac63791.2024.00093",
-            "bibtex": "@inproceedings{Yilmaz_2024,\n    title={Assessing the Silent Frontlines: Exploring the Impact of DDoS Hacktivism in the Russo-Ukrainian War},\n    url={http://dx.doi.org/10.1109/ACSAC63791.2024.00093},\n    DOI={10.1109/acsac63791.2024.00093},\n    booktitle={2024 Annual Computer Security Applications Conference (ACSAC)},\n    publisher={IEEE},\n    author={Yilmaz, Yagiz and Cetin, Orcun and Ozturk, Omer Said and Ekmekcioglu, Emre and Arief, Budi and Hernández-Castro, Julio},\n    year={2024},\n    month=Dec,\n    pages={1156â€“1171} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1145/3568994",
-            "bibtex": "@article{Yilmaz_2023,\n    title={Personality Types and Ransomware Victimisation},\n    volume={4},\n    ISSN={2576-5337},\n    url={http://dx.doi.org/10.1145/3568994},\n    DOI={10.1145/3568994},\n    number={4},\n    journal={Digital Threats: Research and Practice},\n    publisher={Association for Computing Machinery (ACM)},\n    author={Yilmaz, Yagiz and Cetin, Orcun and Grigore, Claudia and Arief, Budi and Hernández-Castro, Julio},\n    year={2023},\n    month=Oct,\n    pages={1â€“25} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
-            "doi": "10.1016/j.jisa.2021.102934",
-            "bibtex": "@article{Yilmaz_2021,\n    title={Investigating the impact of ransomware splash screens},\n    volume={61},\n    ISSN={2214-2126},\n    url={http://dx.doi.org/10.1016/j.jisa.2021.102934},\n    DOI={10.1016/j.jisa.2021.102934},\n    journal={Journal of Information Security and Applications},\n    publisher={Elsevier BV},\n    author={Yilmaz, Yagiz and Cetin, Orcun and Arief, Budi and Hernández-Castro, Julio},\n    year={2021},\n    month=Sept,\n    pages={102934} }\n",
-            "_source": "semantic_scholar"
-        },
-        {
             "doi": "10.1098/rsta.2023.0004",
             "bibtex": "@article{Brandenburger_2024,\n    title={Agreement and disagreement in a non-classical world},\n    volume={382},\n    ISSN={1471-2962},\n    url={http://dx.doi.org/10.1098/rsta.2023.0004},\n    DOI={10.1098/rsta.2023.0004},\n    number={2268},\n    journal={Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences},\n    publisher={The Royal Society},\n    author={Brandenburger, Adam and Contreras-Tejada, Patricia and La Mura, Pierfrancesco and Scarpa, Giannicola and Steverson, Kai},\n    year={2024}, month=Jan }\n",
             "_source": "semantic_scholar"
@@ -729,6 +509,226 @@
         {
             "doi": "10.1007/978-3-642-11731-2_10",
             "bibtex": "@inbook{Scarpa_2010,\n    title={Network Games with Quantum Strategies},\n    ISBN={9783642117312},\n    ISSN={1867-822X},\n    url={http://dx.doi.org/10.1007/978-3-642-11731-2_10},\n    DOI={10.1007/978-3-642-11731-2_10},\n    booktitle={Quantum Communication and Quantum Networking},\n    publisher={Springer Berlin Heidelberg},\n    author={Scarpa, Giannicola},\n    year={2010},\n    pages={74â€“81} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1109/csr64739.2025.11130034",
+            "bibtex": "@inproceedings{Ruiz_Villafranca_2025,\n    title={Adaptive Weighted Ensemble Learning for Intrusion Detection in Industrial IoT and Edge Computing},\n    url={http://dx.doi.org/10.1109/CSR64739.2025.11130034},\n    DOI={10.1109/csr64739.2025.11130034},\n    booktitle={2025 IEEE International Conference on Cyber Security and Resilience (CSR)},\n    publisher={IEEE},\n    author={Ruiz-Villafranca, Sergio and García-Sáez, Luis Miguel and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Gómez, Juan Manuel Castelo and Martínez, Jose Luis},\n    year={2025},\n    month=Aug,\n    pages={248–253} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.iot.2024.101308",
+            "bibtex": "@article{Ruiz_Villafranca_2024,\n    title={A forensic tool for the identification, acquisition and analysis of sources of evidence in IoT investigations},\n    volume={27},\n    ISSN={2542-6605},\n    url={http://dx.doi.org/10.1016/j.iot.2024.101308},\n    DOI={10.1016/j.iot.2024.101308},\n    journal={Internet of Things},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Gómez, Juan Manuel Castelo and Roldán-Gómez, José},\n    year={2024},\n    month=Oct,\n    pages={101308} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/s11227-024-06166-x",
+            "bibtex": "@article{Ruiz_Villafranca_2024,\n    title={A TabPFN-based intrusion detection system for the industrial internet of things},\n    volume={80},\n    ISSN={1573-0484},\n    url={http://dx.doi.org/10.1007/s11227-024-06166-x},\n    DOI={10.1007/s11227-024-06166-x},\n    number={14},\n    journal={The Journal of Supercomputing},\n    publisher={Springer Science and Business Media LLC},\n    author={Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Gómez, Juan Manuel Castelo and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2024},\n    month=May,\n    pages={20080–20117} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.adhoc.2024.103718",
+            "bibtex": "@article{Ruiz_Villafranca_2025,\n    title={A self-contained emulator for the forensic examination of IoE scenarios},\n    volume={168},\n    ISSN={1570-8705},\n    url={http://dx.doi.org/10.1016/j.adhoc.2024.103718},\n    DOI={10.1016/j.adhoc.2024.103718},\n    journal={Ad Hoc Networks},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Castelo Gómez, Juan Manuel and Carrillo-Mondéjar, Javier and Roldán-Gómez, José and Martínez, José Luis Martínez},\n    year={2025},\n    month=Mar,\n    pages={103718} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1093/comjnl/bxad062",
+            "bibtex": "@article{Castelo_G_mez_2023,\n    title={A Concept Forensic Methodology For The Investigation Of IoT Cyberincidents},\n    volume={67},\n    ISSN={1460-2067},\n    url={http://dx.doi.org/10.1093/comjnl/bxad062},\n    DOI={10.1093/comjnl/bxad062},\n    number={4},\n    journal={The Computer Journal},\n    publisher={Oxford University Press (OUP)},\n    author={Castelo Gómez, Juan Manuel and Carrillo-Mondéjar, Javier and Roldán-Gómez, José and Martínez Martínez, José Luis},\n    year={2023},\n    month=June,\n    pages={1324–1345} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/s11227-023-05098-2",
+            "bibtex": "@article{Ruiz_Villafranca_2023,\n    title={MECInOT: a multi-access edge computing and industrial internet of things emulator for the modelling and study of cybersecurity threats},\n    volume={79},\n    ISSN={1573-0484},\n    url={http://dx.doi.org/10.1007/s11227-023-05098-2},\n    DOI={10.1007/s11227-023-05098-2},\n    number={11},\n    journal={The Journal of Supercomputing},\n    publisher={Springer Science and Business Media LLC},\n    author={Ruiz-Villafranca, Sergio and Carrillo-Mondéjar, Javier and Castelo Gómez, Juan Manuel and Roldán-Gómez, José},\n    year={2023},\n    month=Mar,\n    pages={11895–11933} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/s10207-023-00776-x",
+            "bibtex": "@article{Castelo_G_mez_2023,\n    title={Integrating the edge computing paradigm into the development of IoT forensic methodologies},\n    volume={23},\n    ISSN={1615-5270},\n    url={http://dx.doi.org/10.1007/s10207-023-00776-x},\n    DOI={10.1007/s10207-023-00776-x},\n    number={2},\n    journal={International Journal of Information Security},\n    publisher={Springer Science and Business Media LLC},\n    author={Castelo Gómez, Juan Manuel and Ruiz-Villafranca, Sergio},\n    year={2023},\n    month=Nov,\n    pages={1093–1116} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.engappai.2023.106344",
+            "bibtex": "@article{Rold_n_G_mez_2023,\n    title={An automatic complex event processing rules generation system for the recognition of real-time IoT attack patterns},\n    volume={123},\n    ISSN={0952-1976},\n    url={http://dx.doi.org/10.1016/j.engappai.2023.106344},\n    DOI={10.1016/j.engappai.2023.106344},\n    journal={Engineering Applications of Artificial Intelligence},\n    publisher={Elsevier BV},\n    author={Roldán-Gómez, José and Boubeta-Puig, Juan and Carrillo-Mondéjar, Javier and Castelo Gómez, Juan Manuel and del Rincón, Jesús Martínez},\n    year={2023},\n    month=Aug,\n    pages={106344} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.comnet.2023.109868",
+            "bibtex": "@article{Ruiz_Villafranca_2023,\n    title={A MEC-IIoT intelligent threat detector based on machine learning boosted tree algorithms},\n    volume={233},\n    ISSN={1389-1286},\n    url={http://dx.doi.org/10.1016/j.comnet.2023.109868},\n    DOI={10.1016/j.comnet.2023.109868},\n    journal={Computer Networks},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Gómez, Juan Manuel Castelo and Villalón, José Miguel},\n    year={2023},\n    month=Sept,\n    pages={109868} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.fsidi.2022.301451",
+            "bibtex": "@article{Castelo_G_mez_2022,\n    title={Forensic analysis of the Xiaomi Mi Smart Sensor Set},\n    volume={42-43},\n    ISSN={2666-2817},\n    url={http://dx.doi.org/10.1016/j.fsidi.2022.301451},\n    DOI={10.1016/j.fsidi.2022.301451},\n    journal={Forensic Science International: Digital Investigation},\n    publisher={Elsevier BV},\n    author={Castelo Gómez, Juan Manuel and Carrillo-Mondéjar, Javier and Martínez Martínez, José Luis and Navarro García, Jorge},\n    year={2022},\n    month=Oct,\n    pages={301451} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1088/1742-6596/2224/1/012082",
+            "bibtex": "@article{Castelo_G_mez_2022,\n    title={Forensic Analysis of the IoT Operating System Ubuntu Core},\n    volume={2224},\n    ISSN={1742-6596},\n    url={http://dx.doi.org/10.1088/1742-6596/2224/1/012082},\n    DOI={10.1088/1742-6596/2224/1/012082},\n    number={1},\n    journal={Journal of Physics: Conference Series},\n    publisher={IOP Publishing},\n    author={Castelo Gómez, Juan Manuel and Roldán Gómez, José and Martínez, José Luis Martínez and Amo Mínguez, Álvaro del},\n    year={2022},\n    month=Apr,\n    pages={012082} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1109/smc52423.2021.9658711",
+            "bibtex": "@inproceedings{Roldan_Gomez_2021,\n    title={Attack Pattern Recognition in the Internet of Things using Complex Event Processing and Machine Learning},\n    url={http://dx.doi.org/10.1109/SMC52423.2021.9658711},\n    DOI={10.1109/smc52423.2021.9658711},\n    booktitle={2021 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},\n    publisher={IEEE},\n    author={Roldan-Gomez, Jose and Boubeta-Puig, Juan and Castelo Gomez, Juan Manuel and Carrillo-Mondejar, Javier and Martínez Martínez, Jose Luis},\n    year={2021},\n    month=Oct,\n    pages={1919â€“1926} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1155/2020/8810708",
+            "bibtex": "@article{Carrillo_Mondejar_2020,\n    title={Automatic Analysis Architecture of IoT Malware Samples},\n    volume={2020},\n    ISSN={1939-0114},\n    url={http://dx.doi.org/10.1155/2020/8810708},\n    DOI={10.1155/2020/8810708},\n    journal={Security and Communication Networks},\n    publisher={Wiley},\n    author={Carrillo-Mondejar, Javier and Castelo Gomez, Juan Manuel and Núñez-Gómez, Carlos and Roldán Gómez, Jose and Martínez, José Luis},\n    editor={Zhang, Yin},\n    year={2020},\n    month=Oct,\n    pages={1–12} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/s11416-020-00359-7",
+            "bibtex": "@article{Carrillo_Mond_jar_2020,\n    title={An instrumentation based algorithm for stack overflow detection},\n    volume={16},\n    ISSN={2263-8733},\n    url={http://dx.doi.org/10.1007/s11416-020-00359-7},\n    DOI={10.1007/s11416-020-00359-7},\n    number={3},\n    journal={Journal of Computer Virology and Hacking Techniques},\n    publisher={Springer Science and Business Media LLC},\n    author={Carrillo-Mondéjar, J. and Castelo-Gómez, J. M. and Roldán-Gómez, J. and Martínez, J. L.},\n    year={2020},\n    month=July,\n    pages={245–256} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.3390/e21121141",
+            "bibtex": "@article{Castelo_G_mez_2019,\n    title={Non-Volatile Memory Forensic Analysis in Windows 10 IoT Core},\n    volume={21},\n    ISSN={1099-4300},\n    url={http://dx.doi.org/10.3390/e21121141},\n    DOI={10.3390/e21121141},\n    number={12},\n    journal={Entropy},\n    publisher={MDPI AG},\n    author={Castelo Gómez, Juan Manuel and Roldán Gómez, José and Carrillo Mondéjar, Javier and Martínez Martínez, José Luis},\n    year={2019},\n    month=Nov,\n    pages={1141} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.comnet.2026.112205",
+            "bibtex": "@article{Garc_a_S_ez_2026,\n    title={Hybrid clustering-guided federated learning for robust intrusion detection in highly heterogeneous IoT environments},\n    volume={281},\n    ISSN={1389-1286},\n    url={http://dx.doi.org/10.1016/j.comnet.2026.112205},\n    DOI={10.1016/j.comnet.2026.112205},\n    journal={Computer Networks},\n    publisher={Elsevier BV},\n    author={García-Sáez, Luis Miguel and Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2026},\n    month=May,\n    pages={112205} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3767740",
+            "bibtex": "@article{Garc_a_S_ez_2026,\n    title={Poisoning-Resilient Federated Learning for MEC-IoT Environments Using Blockchain},\n    volume={26},\n    ISSN={1557-6051},\n    url={http://dx.doi.org/10.1145/3767740},\n    DOI={10.1145/3767740},\n    number={1},\n    journal={ACM Transactions on Internet Technology},\n    publisher={Association for Computing Machinery (ACM)},\n    author={García-Sáez, Luis Miguel and Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2026},\n    month=Jan,\n    pages={1–30} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1109/smc58881.2025.11342921",
+            "bibtex": "@inproceedings{Garc_a_S_ez_2025,\n    title={Adaptive Federated Learning-Based Architecture for Intrusion Detection in IoT/IIoT Environments},\n    url={http://dx.doi.org/10.1109/SMC58881.2025.11342921},\n    DOI={10.1109/smc58881.2025.11342921},\n    booktitle={2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},\n    publisher={IEEE},\n    author={García-Sáez, Luis Miguel and Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis},\n    year={2025},\n    month=Oct,\n    pages={6810–6815} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.future.2025.107707",
+            "bibtex": "@article{Ruiz_Villafranca_2025,\n    title={WFE-Tab: Overcoming limitations of TabPFN in IIoT-MEC environments with a weighted fusion ensemble-TabPFN model for improved IDS performance},\n    volume={166},\n    ISSN={0167-739X},\n    url={http://dx.doi.org/10.1016/j.future.2025.107707},\n    DOI={10.1016/j.future.2025.107707},\n    journal={Future Generation Computer Systems},\n    publisher={Elsevier BV},\n    author={Ruiz-Villafranca, Sergio and Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Martínez, José Luis and Gañán, Carlos H.},\n    year={2025},\n    month=May,\n    pages={107707} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.3390/app122110991",
+            "bibtex": "@article{Rold_n_G_mez_2022,\n    title={Security Analysis of the MQTT-SN Protocol for the Internet of Things},\n    volume={12},\n    ISSN={2076-3417},\n    url={http://dx.doi.org/10.3390/app122110991},\n    DOI={10.3390/app122110991},\n    number={21},\n    journal={Applied Sciences},\n    publisher={MDPI AG},\n    author={Roldán-Gómez, José and Carrillo-Mondéjar, Javier and Castelo Gómez, Juan Manuel and Ruiz-Villafranca, Sergio},\n    year={2022},\n    month=Oct,\n    pages={10991} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.4067/s0718-34292011000300013",
+            "bibtex": "@article{Fierro_Tapia_2011,\n    title={Carábidos (Coleóptera: Carabidae) presentes en un relicto vegetacional del llano central de La Araucanía},\n    volume={29},\n    ISSN={0718-3429},\n    url={http://dx.doi.org/10.4067/S0718-34292011000300013},\n    DOI={10.4067/s0718-34292011000300013},\n    number={3},\n    journal={Idesia (Arica)},\n    publisher={SciELO Agencia Nacional de Investigacion y Desarrollo (ANID)},\n    author={Fierro Tapia, Andrés and Zúñiga Alvarez, Alfredo and Aguilera Puente, Alfonso and Rebolledo Ranz, Ramón},\n    year={2011},\n    month=Dec,\n    pages={87–94} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3592533.3592811",
+            "bibtex": "@inproceedings{Raffa_2023,\n    series={SESAME ’23},\n    title={AWSomePy: A Dataset and Characterization of Serverless Applications},\n    url={http://dx.doi.org/10.1145/3592533.3592811},\n    DOI={10.1145/3592533.3592811},\n    booktitle={Proceedings of the 1st Workshop on SErverless Systems, Applications and MEthodologies},\n    publisher={ACM},\n    author={Raffa, Giuseppe and Alís, Jorge Blasco and O’Keeffe, Dan and Dash, Santanu Kumar},\n    year={2023},\n    month=May,\n    pages={50–56},\n    collection={SESAME ’23} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3176258.3176945",
+            "bibtex": "@inproceedings{Sivakumaran_2018,\n    series={CODASPY ’18},\n    title={A Low Energy Profile: Analysing Characteristic Security on BLE Peripherals},\n    url={http://dx.doi.org/10.1145/3176258.3176945},\n    DOI={10.1145/3176258.3176945},\n    booktitle={Proceedings of the Eighth ACM Conference on Data and Application Security and Privacy},\n    publisher={ACM},\n    author={Sivakumaran, Pallavi and Blasco Alis, Jorge},\n    year={2018},\n    month=Mar,\n    pages={152–154},\n    collection={CODASPY ’18} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.jss.2014.11.050",
+            "bibtex": "@article{Blasco_2015,\n    title={Hindering data theft with encrypted data trees},\n    volume={101},\n    ISSN={0164-1212},\n    url={http://dx.doi.org/10.1016/J.JSS.2014.11.050},\n    DOI={10.1016/j.jss.2014.11.050},\n    journal={Journal of Systems and Software},\n    publisher={Elsevier BV},\n    author={Blasco, Jorge and Tapiador, Juan E. and Peris-López, Pedro and Suarez-Tangil, Guillermo},\n    year={2015},\n    month=Mar,\n    pages={147â€“158} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.eswa.2013.07.106",
+            "bibtex": "@article{Suarez_Tangil_2014,\n    title={Dendroid: A text mining approach to analyzing and classifying code structures in Android malware families},\n    volume={41},\n    ISSN={0957-4174},\n    url={http://dx.doi.org/10.1016/j.eswa.2013.07.106},\n    DOI={10.1016/j.eswa.2013.07.106},\n    number={4},\n    journal={Expert Systems with Applications},\n    publisher={Elsevier BV},\n    author={Suarez-Tangil, Guillermo and Tapiador, Juan E. and Peris-López, Pedro and Blasco, Jorge},\n    year={2014},\n    month=Mar,\n    pages={1104â€“1117} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1155/2014/120626",
+            "bibtex": "@article{de_Fuentes_2014,\n    title={Applying Information Hiding in VANETs to Covertly Report Misbehaving Vehicles},\n    volume={10},\n    ISSN={1550-1477},\n    url={http://dx.doi.org/10.1155/2014/120626},\n    DOI={10.1155/2014/120626},\n    number={2},\n    journal={International Journal of Distributed Sensor Networks},\n    publisher={SAGE Publications},\n    author={de Fuentes, Jose Maria and Blasco, Jorge and González-Tablas, Ana Isabel and González-Manzano, Lorena},\n    year={2014},\n    month=Feb,\n    pages={120626} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1109/cns.2014.6997518",
+            "bibtex": "@inproceedings{Blasco_2014,\n    title={A tunable proof of ownership scheme for deduplication using Bloom filters},\n    url={http://dx.doi.org/10.1109/CNS.2014.6997518},\n    DOI={10.1109/cns.2014.6997518},\n    booktitle={2014 IEEE Conference on Communications and Network Security},\n    publisher={IEEE},\n    author={Blasco, Jorge and Di Pietro, Roberto and Orfila, Agustin and Sorniotti, Alessandro},\n    year={2014},\n    month=Oct,\n    pages={481â€“489} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.sysarc.2013.07.009",
+            "bibtex": "@article{de_Fuentes_2013,\n    title={WEVAN – A mechanism for evidence creation and verification in VANETs},\n    volume={59},\n    ISSN={1383-7621},\n    url={http://dx.doi.org/10.1016/j.sysarc.2013.07.009},\n    DOI={10.1016/j.sysarc.2013.07.009},\n    number={10},\n    journal={Journal of Systems Architecture},\n    publisher={Elsevier BV},\n    author={de Fuentes, J.M. and González-Manzano, L. and González-Tablas, A.I. and Blasco, J.},\n    year={2013},\n    month=Nov,\n    pages={985–995} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.cose.2012.01.008",
+            "bibtex": "@article{Blasco_2012,\n    title={Bypassing information leakage protection with trusted applications},\n    volume={31},\n    ISSN={0167-4048},\n    url={http://dx.doi.org/10.1016/J.COSE.2012.01.008},\n    DOI={10.1016/j.cose.2012.01.008},\n    number={4},\n    journal={Computers &amp; Security},\n    publisher={Elsevier BV},\n    author={Blasco, Jorge and Hernández-Castro, Julio Cesar and Tapiador, Juan E. and Ribagorda, Arturo},\n    year={2012},\n    month=June,\n    pages={557â€“568} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.jnca.2011.10.003",
+            "bibtex": "@article{Blasco_2012,\n    title={A framework for avoiding steganography usage over HTTP},\n    volume={35},\n    ISSN={1084-8045},\n    url={http://dx.doi.org/10.1016/j.jnca.2011.10.003},\n    DOI={10.1016/j.jnca.2011.10.003},\n    number={1},\n    journal={Journal of Network and Computer Applications},\n    publisher={Elsevier BV},\n    author={Blasco, Jorge and Hernández-Castro, Julio Cesar and de Fuentes, José María and Ramos, Benjamín},\n    year={2012},\n    month=Jan,\n    pages={491–501} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.4018/978-1-60960-765-4.ch004",
+            "bibtex": "@inbook{Raya_2011,\n    title={Cross-Site Scripting: An overview},\n    url={http://dx.doi.org/10.4018/978-1-60960-765-4.CH004},\n    DOI={10.4018/978-1-60960-765-4.ch004},\n    booktitle={Innovations in SMEs and Conducting E-Business},\n    publisher={IGI Global},\n    author={Raya, Almudena Alcaide and Alís, Jorge Blasco and Herrero, Eduardo Galán and Diaz-Pabón, Agustín Orfila},\n    year={2011},\n    pages={61–75} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1016/j.cose.2011.08.010",
+            "bibtex": "@article{Gascon_2011,\n    title={Analysis of update delays in signature-based network intrusion detection systems},\n    volume={30},\n    ISSN={0167-4048},\n    url={http://dx.doi.org/10.1016/J.COSE.2011.08.010},\n    DOI={10.1016/j.cose.2011.08.010},\n    number={8},\n    journal={Computers &amp; Security},\n    publisher={Elsevier BV},\n    author={Gascon, Hugo and Orfila, Agustin and Blasco, Jorge},\n    year={2011},\n    month=Nov,\n    pages={613â€“624} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1109/ares.2010.53",
+            "bibtex": "@inproceedings{Blasco_2010,\n    title={Improving Network Intrusion Detection by Means of Domain-Aware Genetic Programming},\n    url={http://dx.doi.org/10.1109/ARES.2010.53},\n    DOI={10.1109/ares.2010.53},\n    booktitle={2010 International Conference on Availability, Reliability and Security},\n    publisher={IEEE},\n    author={Blasco, Jorge and Orfila, Agustín and Ribagorda, Arturo},\n    year={2010},\n    month=Feb,\n    pages={327–332} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/978-3-642-04091-7_16",
+            "bibtex": "@inbook{Suarez_Tangil_2009,\n    title={Automatic Rule Generation Based on Genetic Programming for Event Correlation},\n    ISBN={9783642040917},\n    ISSN={1867-5670},\n    url={http://dx.doi.org/10.1007/978-3-642-04091-7_16},\n    DOI={10.1007/978-3-642-04091-7_16},\n    booktitle={Computational Intelligence in Security for Information Systems},\n    publisher={Springer Berlin Heidelberg},\n    author={Suarez-Tangil, G. and Palomar, E. and de Fuentes, J. M. and Blasco, J. and Ribagorda, A.},\n    year={2009},\n    pages={127â€“134} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/978-3-642-01244-0_12",
+            "bibtex": "@inbook{Blasco_2009,\n    title={Steganalysis of Hydan},\n    ISBN={9783642012440},\n    ISSN={1868-422X},\n    url={http://dx.doi.org/10.1007/978-3-642-01244-0_12},\n    DOI={10.1007/978-3-642-01244-0_12},\n    booktitle={Emerging Challenges for Security, Privacy and Trust},\n    publisher={Springer Berlin Heidelberg},\n    author={Blasco, Jorge and Hernández-Castro, Julio C. and Tapiador, Juan M. E. and Ribagorda, Arturo and Orellana-Quiros, Miguel A.},\n    year={2009},\n    pages={132â€“142} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.5220/0001925403990406",
+            "bibtex": "@inproceedings{2008,\n    url={http://dx.doi.org/10.5220/0001925403990406},\n    DOI={10.5220/0001925403990406},\n    booktitle={Proceedings of the International Conference on Security and Cryptography},\n    publisher={SciTePress - Science and and Technology Publications},\n    year={2008},\n    pages={399â€“406} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/s10207-025-01015-1",
+            "bibtex": "@article{Wang_2025,\n    title={Secure in the dark? An in-depth analysis of dark web markets security},\n    volume={24},\n    ISSN={1615-5270},\n    url={http://dx.doi.org/10.1007/s10207-025-01015-1},\n    DOI={10.1007/s10207-025-01015-1},\n    number={3},\n    journal={International Journal of Information Security},\n    publisher={Springer Science and Business Media LLC},\n    author={Wang, Yichao and Arief, Budi and Hernández-Castro, Julio},\n    year={2025}, month=Apr }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3688459.3688470",
+            "bibtex": "@inproceedings{Leguesse_2024,\n    series={EuroUSEC 2024},\n    title={A Metric to Assess the Reliability of Crowd-sourced SUS Scores: A Case Study on the PoPLar Authentication Tool},\n    url={http://dx.doi.org/10.1145/3688459.3688470},\n    DOI={10.1145/3688459.3688470},\n    booktitle={Proceedings of the 2024 European Symposium on Usable Security},\n    publisher={ACM},\n    author={Leguesse, Yonas and Vella, Mark and Colombo, Christian and Hernández-Castro, Julio},\n    year={2024},\n    month=Sept,\n    pages={309â€“321},\n    collection={EuroUSEC 2024} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3655693.3655716",
+            "bibtex": "@inproceedings{Ozkok_2024,\n    series={EICC 2024},\n    title={Honeypot’s Best Friend? Investigating ChatGPT’s Ability to Evaluate Honeypot Logs},\n    url={http://dx.doi.org/10.1145/3655693.3655716},\n    DOI={10.1145/3655693.3655716},\n    booktitle={European Interdisciplinary Cybersecurity Conference},\n    publisher={ACM},\n    author={Ozkok, Meryem Berfin and Birinci, Baturay and Cetin, Orcun and Arief, Budi and Hernández-Castro, Julio},\n    year={2024},\n    month=June,\n    pages={128–135},\n    collection={EICC 2024} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3655693.3655700",
+            "bibtex": "@inproceedings{Wang_2024,\n    series={EICC 2024},\n    title={Analysis of Security Mechanisms of Dark Web Markets},\n    url={http://dx.doi.org/10.1145/3655693.3655700},\n    DOI={10.1145/3655693.3655700},\n    booktitle={European Interdisciplinary Cybersecurity Conference},\n    publisher={ACM},\n    author={Wang, Yichao and Arief, Budi and Hernández-Castro, Julio},\n    year={2024},\n    month=June,\n    pages={120â€“127},\n    collection={EICC 2024} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1145/3629999",
+            "bibtex": "@article{Arief_2023,\n    title={Introduction to the Special Issue on Ransomware},\n    volume={4},\n    ISSN={2576-5337},\n    url={http://dx.doi.org/10.1145/3629999},\n    DOI={10.1145/3629999},\n    number={4},\n    journal={Digital Threats: Research and Practice},\n    publisher={Association for Computing Machinery (ACM)},\n    author={Arief, Budi and Connolly, Lena and Hernández-Castro, Julio and Liska, Allan and Ryan, Peter Y A.},\n    year={2023},\n    month=Nov,\n    pages={1â€“3} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.3390/e24050613",
+            "bibtex": "@article{Almaraz_Luengo_2022,\n    title={Critical Analysis of Hypothesis Tests in Federal Information Processing Standard (140-2)},\n    volume={24},\n    ISSN={1099-4300},\n    url={http://dx.doi.org/10.3390/e24050613},\n    DOI={10.3390/e24050613},\n    number={5},\n    journal={Entropy},\n    publisher={MDPI AG},\n    author={Almaraz Luengo, Elena and Cerna, Marcos Brian Leiva and Villalba, Luis Javier GarcÃ­a and Hernández-Castro, Julio and Hurley-Smith, Darren},\n    year={2022},\n    month=Apr,\n    pages={613} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.3390/s18103372",
+            "bibtex": "@article{Armas_Vega_2018,\n    title={Digital Images Authentication Technique Based on DWT, DCT and Local Binary Patterns},\n    volume={18},\n    ISSN={1424-8220},\n    url={http://dx.doi.org/10.3390/s18103372},\n    DOI={10.3390/s18103372},\n    number={10},\n    journal={Sensors},\n    publisher={MDPI AG},\n    author={Armas Vega, Esteban Alejandro and Sandoval Orozco, Ana Lucila and GarcÃ­a Villalba, Luis Javier and Hernández-Castro, Julio},\n    year={2018},\n    month=Oct,\n    pages={3372} }\n",
+            "_source": "semantic_scholar"
+        },
+        {
+            "doi": "10.1007/s11042-013-1837-6",
+            "bibtex": "@article{Sandoval_Orozco_2014,\n    title={Analysis of errors in exif metadata on mobile devices},\n    volume={74},\n    ISSN={1573-7721},\n    url={http://dx.doi.org/10.1007/s11042-013-1837-6},\n    DOI={10.1007/s11042-013-1837-6},\n    number={13},\n    journal={Multimedia Tools and Applications},\n    publisher={Springer Science and Business Media LLC},\n    author={Sandoval Orozco, Ana Lucila and Arenas González, David Manuel and García Villalba, Luis Javier and Hernández-Castro, Julio},\n    year={2014},\n    month=Jan,\n    pages={4735–4763} }\n",
             "_source": "semantic_scholar"
         },
         {

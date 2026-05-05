@@ -4,6 +4,7 @@ import re
 
 PUBLICATIONS_FILE = "publications.json"
 PAPERS_BIB_FILE = "papers.bib"
+CONFIG_FILE = "config.json"
 
 # DOIs ya vistos (para evitar duplicados globales)
 _seen_dois = set()
@@ -22,6 +23,15 @@ AUTHOR_FIXES = {
     "Martinez": "Martínez"
 }
 
+# -----------------------------------------------------------
+# load_config()
+# -----------------------------------------------------------
+def load_config():
+    """Carga la configuración desde config.json (año de filtrado para papers.bib)."""
+    if not os.path.exists(CONFIG_FILE):
+        return {"filter_year": None}
+    with open(CONFIG_FILE, "r", encoding="utf-8") as f:
+        return json.load(f)
 
 # -----------------------------------------------------------
 # load_publications()
@@ -51,7 +61,6 @@ def load_publications():
 
     return data
 
-
 # -----------------------------------------------------------
 # format_bibtex()
 # -----------------------------------------------------------
@@ -60,10 +69,8 @@ def format_bibtex(bibtex_raw):
     if not bibtex_raw:
         return ""
 
-    # Quitar espacios basura
     bib = bibtex_raw.strip()
 
-    # Separar por comas que cierran un campo
     parts = re.split(r",(?![^{}]*\})", bib)
 
     formatted = []
@@ -76,12 +83,10 @@ def format_bibtex(bibtex_raw):
         else:
             formatted.append("    " + part + ",")
 
-    # Asegurar cierre en línea propia
     if not formatted[-1].endswith("}"):
         formatted[-1] += "\n}"
 
     return "\n".join(formatted) + "\n"
-
 
 # -----------------------------------------------------------
 # normalize_author_names()
@@ -94,7 +99,6 @@ def normalize_author_names(bibtex):
     for wrong, correct in AUTHOR_FIXES.items():
         bibtex = bibtex.replace(wrong, correct)
 
-    # Correcciones LaTeX comunes
     bibtex = bibtex.replace("{\\'i}", "í")
     bibtex = bibtex.replace("{\\'a}", "á")
     bibtex = bibtex.replace("{\\'e}", "é")
@@ -103,24 +107,37 @@ def normalize_author_names(bibtex):
 
     return bibtex
 
-
 # -----------------------------------------------------------
 # update_papers_bib()
 # -----------------------------------------------------------
 def update_papers_bib(publications):
-    """Genera o actualiza papers.bib con todos los BibTeX."""
+    """
+    Genera papers.bib SOLO con las publicaciones del año indicado en config.json.
+    El año se extrae directamente del BibTeX.
+    """
+    config = load_config()
+    filter_year = config.get("filter_year")
+
     with open(PAPERS_BIB_FILE, "w", encoding="utf-8") as f:
         for entry in publications:
             bib = entry.get("bibtex", "").strip()
+
+            # Extraer año desde el BibTeX
+            match = re.search(r"year\s*=\s*[{\"]?(\d{4})", bib)
+            year = int(match.group(1)) if match else None
+
+            # Filtrar por año
+            if filter_year is not None and year != filter_year:
+                continue
+
             if bib:
                 f.write(bib + "\n\n")
-
 
 # -----------------------------------------------------------
 # save_publications()
 # -----------------------------------------------------------
 def save_publications(data):
-    """Guarda publications.json y actualiza papers.bib."""
+    """Guarda publications.json (sin filtrar) y actualiza papers.bib (filtrado por año)."""
     wrapper = {
         "total": len(data),
         "publications": data
@@ -131,7 +148,6 @@ def save_publications(data):
 
     update_papers_bib(data)
 
-
 # -----------------------------------------------------------
 # add_entry()
 # -----------------------------------------------------------
@@ -141,19 +157,19 @@ def add_entry(data, doi, bibtex, source):
 
     doi_norm = doi.strip().lower()
 
-    # 1. Evitar duplicados globales
+    # Evitar duplicados globales
     if doi_norm in _seen_dois:
         return data, False
 
     _seen_dois.add(doi_norm)
 
-    # 2. Formatear BibTeX
+    # Formatear BibTeX
     bibtex = format_bibtex(bibtex)
 
-    # 3. Corregir nombres
+    # Corregir nombres
     bibtex = normalize_author_names(bibtex)
 
-    # 4. Crear entrada
+    # Crear entrada SIN guardar el año
     new_entry = {
         "doi": doi_norm,
         "bibtex": bibtex,
