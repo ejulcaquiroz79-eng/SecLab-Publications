@@ -1,4 +1,4 @@
-kk# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -78,10 +78,13 @@ coverage.xml
 # Linux
 *~
 
-# Project-specific
-# (ANTES ignorabas publications_backup.json, si ya no lo usas puedes eliminarlo)
-# publications_backup.json
+# -----------------------------------------------------------
+# Project-specific (SecLab Publications)
+# -----------------------------------------------------------
 
-# NO ignoramos publications.json ni papers.bib
-# porque forman parte del resultado del proyecto
+# Archivos generados automáticamente (NO deben subirse)
+publications.json
+papers.bib
 
+# Si vuelves a usar backups, ignóralos también
+publications_backup.json
