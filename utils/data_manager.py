@@ -27,7 +27,6 @@ AUTHOR_FIXES = {
 # load_config()
 # -----------------------------------------------------------
 def load_config():
-    """Carga la configuración desde config.json (año de filtrado para papers.bib)."""
     if not os.path.exists(CONFIG_FILE):
         return {"filter_year": None}
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
@@ -37,7 +36,6 @@ def load_config():
 # load_publications()
 # -----------------------------------------------------------
 def load_publications():
-    """Carga publications.json y reconstruye el set de DOIs vistos."""
     global _seen_dois
 
     if not os.path.exists(PUBLICATIONS_FILE):
@@ -46,12 +44,8 @@ def load_publications():
     with open(PUBLICATIONS_FILE, "r", encoding="utf-8") as f:
         raw = json.load(f)
 
-    if isinstance(raw, dict) and "publications" in raw:
-        data = raw["publications"]
-    else:
-        data = raw
+    data = raw["publications"] if isinstance(raw, dict) and "publications" in raw else raw
 
-    # Normalizar DOIs y reconstruir _seen_dois
     for entry in data:
         doi = entry.get("doi")
         if doi:
@@ -65,12 +59,10 @@ def load_publications():
 # format_bibtex()
 # -----------------------------------------------------------
 def format_bibtex(bibtex_raw):
-    """Convierte un BibTeX en formato limpio y multilínea."""
     if not bibtex_raw:
         return ""
 
     bib = bibtex_raw.strip()
-
     parts = re.split(r",(?![^{}]*\})", bib)
 
     formatted = []
@@ -92,7 +84,6 @@ def format_bibtex(bibtex_raw):
 # normalize_author_names()
 # -----------------------------------------------------------
 def normalize_author_names(bibtex):
-    """Corrige nombres con tildes dentro del campo author."""
     if "author=" not in bibtex:
         return bibtex
 
@@ -108,13 +99,79 @@ def normalize_author_names(bibtex):
     return bibtex
 
 # -----------------------------------------------------------
+# normalize_pages() con soporte para eid
+# -----------------------------------------------------------
+def normalize_pages(bibtex):
+    """
+    Limpia el campo pages={} dentro del BibTeX:
+    - Corrige guiones corruptos (â€“ → – → -)
+    - Convierte rangos válidos
+    - Acepta páginas reales (0–1000)
+    - Si pages > 1000 → se elimina y se convierte en eid={...}
+    """
+    match = re.search(r"pages\s*=\s*[{\"]([^}\"]+)", bibtex)
+    if not match:
+        return bibtex
+
+    pages_raw = match.group(1)
+
+    # 1. Corregir caracteres corruptos
+    pages = pages_raw.replace("â€“", "-").replace("–", "-").replace("—", "-")
+    pages = pages.strip()
+
+    eid_value = None  # Para guardar número de artículo si aplica
+
+    # 2. Rango tipo "12-34"
+    if "-" in pages:
+        start, end = pages.split("-", 1)
+        if start.isdigit() and end.isdigit():
+            start_i = int(start)
+            end_i = int(end)
+
+            # Rango válido
+            if 0 <= start_i <= 1000 and 0 <= end_i <= 1000:
+                pages = f"{start_i}-{end_i}"
+            else:
+                pages = None
+        else:
+            pages = None
+
+    # 3. Número único
+    elif pages.isdigit():
+        num = int(pages)
+
+        # Página válida
+        if 0 <= num <= 1000:
+            pages = str(num)
+        else:
+            # Número de artículo → convertir a eid
+            eid_value = pages
+            pages = None
+
+    else:
+        pages = None
+
+    # 4. Eliminar campo pages si es inválido
+    if pages is None:
+        bibtex = re.sub(r"pages\s*=\s*[{\"].+?[}\"],?", "", bibtex)
+
+        # Si detectamos número de artículo → añadir eid
+        if eid_value:
+            bibtex = bibtex.rstrip()
+            if bibtex.endswith("}"):
+                bibtex = bibtex[:-1] + f",\n    eid={{{eid_value}}}\n}}"
+        return bibtex
+
+    # 5. Reemplazar valor limpio
+    bibtex = re.sub(r"pages\s*=\s*[{\"].+?[}\"],?",
+                    f"pages={{{pages}}}", bibtex)
+
+    return bibtex
+
+# -----------------------------------------------------------
 # update_papers_bib()
 # -----------------------------------------------------------
 def update_papers_bib(publications):
-    """
-    Genera papers.bib SOLO con las publicaciones del año indicado en config.json.
-    El año se extrae directamente del BibTeX.
-    """
     config = load_config()
     filter_year = config.get("filter_year")
 
@@ -122,11 +179,9 @@ def update_papers_bib(publications):
         for entry in publications:
             bib = entry.get("bibtex", "").strip()
 
-            # Extraer año desde el BibTeX
             match = re.search(r"year\s*=\s*[{\"]?(\d{4})", bib)
             year = int(match.group(1)) if match else None
 
-            # Filtrar por año
             if filter_year is not None and year != filter_year:
                 continue
 
@@ -137,7 +192,6 @@ def update_papers_bib(publications):
 # save_publications()
 # -----------------------------------------------------------
 def save_publications(data):
-    """Guarda publications.json (sin filtrar) y actualiza papers.bib (filtrado por año)."""
     wrapper = {
         "total": len(data),
         "publications": data
@@ -152,24 +206,19 @@ def save_publications(data):
 # add_entry()
 # -----------------------------------------------------------
 def add_entry(data, doi, bibtex, source):
-    """Añade una entrada si el DOI no existe. Formatea y corrige BibTeX."""
     global _seen_dois
 
     doi_norm = doi.strip().lower()
 
-    # Evitar duplicados globales
     if doi_norm in _seen_dois:
         return data, False
 
     _seen_dois.add(doi_norm)
 
-    # Formatear BibTeX
     bibtex = format_bibtex(bibtex)
-
-    # Corregir nombres
     bibtex = normalize_author_names(bibtex)
+    bibtex = normalize_pages(bibtex)
 
-    # Crear entrada SIN guardar el año
     new_entry = {
         "doi": doi_norm,
         "bibtex": bibtex,
